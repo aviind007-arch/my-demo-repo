@@ -1,0 +1,37 @@
+
+
+https://chatgpt.com/c/6b2230e1-d7c0-83ee-a270-23e554319e6b
+
+
+
+let result; // External variable
+let line;
+
+ function getData() {
+    return new Promise((resolve) => {
+      //  resolve("Hello JavaScript");
+      setTimeout(()=>{
+        resolve("Hello JavaScript");
+      },1000)
+    });
+}
+
+function getLine(){
+ return new Promise((resolve) => {
+      //  resolve("Hello JavaScript");
+      setTimeout(()=>{
+        resolve("---------------------------------------------");
+      },100)
+    });
+}
+
+async function main() {
+   // line = await getLine();
+    console.log(line)
+    result = await getData();
+    console.log(result);
+    line = await getLine();
+    console.log(line)
+}
+
+main()
